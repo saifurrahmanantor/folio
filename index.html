@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Folio</title>
+<meta name="description" content="A personal ebook library and reader: a wooden shelf, real page turns, drawing and notes. Books stay in your browser.">
+<!-- The browser itself limits this page: it may only fetch its own files and the public copy of Project Gutenberg. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; font-src 'self' data: blob:; connect-src 'self' blob: https://raw.githubusercontent.com; worker-src 'self' blob:; form-action 'none'; base-uri 'none'">
+<link rel="icon" href="icon.svg">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#e9e0d0">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<main id="wall" aria-label="Bookshelf">
+ <div id="glow"></div><div id="window"></div>
+ <div id="line"></div><div id="wood"><i></i><b></b></div>
+ <p id="none" hidden></p>
+</main>
+<div id="top" class="tops"><div class="pill" id="tl"></div><div class="pill" id="tr"></div></div>
+<div id="cats" class="pill" hidden></div>
+<section id="reader" aria-label="Book" hidden>
+ <div id="desk"></div>
+ <div id="stage"><div id="zoom"><div id="book"></div></div></div>
+ <div id="rtop" class="tops"><div class="pill" id="rl"></div><div class="pill" id="rr"></div></div>
+ <div id="tray"><button id="pg"></button><div id="tools"></div><button class="ib" id="undo"></button></div>
+ <div id="sel" class="pill" hidden></div>
+</section>
+<div id="dim"></div>
+<h1 id="title"><span></span></h1>
+<div id="pop" class="pop" hidden></div>
+<dialog id="sheet" class="sheet"></dialog>
+<p id="say" role="status"></p>
+<input type="file" id="files" multiple hidden accept=".pdf,.epub,.txt,.text,.md,application/pdf,application/epub+zip,text/plain"><input type="file" id="dir" multiple webkitdirectory hidden><input type="file" id="bak" hidden accept=".zip,application/zip">
+<div id="meas" aria-hidden="true"></div>
+<script src="store.js"></script><script src="parse.js"></script><script src="shelf.js"></script><script src="catalogue.js"></script><script src="reader.js"></script><script src="ink.js"></script><script src="ui.js"></script>
+</body>
+</html>
